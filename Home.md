@@ -15,3 +15,16 @@ Hemlock
 - It also features portals, which it has two that take you straight to a bridge by the monument for easier access and to negate height advantage if the other team captures your hill where the objective is. 
 
 XML - https://pastebin.com/UaWdqsyE
+
+Harbor
+-
+
+**Overview**
+`Harbor` is a 2 team DTM with a dock-and-harbor style platform, featuring a more traditional style DTC. Harbor was built by DoomyBoy, and contains a standard obsidian core that must be leaked down below.
+
+![](http://i.imgur.com/kHF2T4S.png?1)
+
+**Features**
+This map does not have any special features. If you wish to make a more traditional map, you may use this one as reference (however, it does contain basic filters that are necessary when making your XML).
+
+**XML** - https://pastebin.com/4fV8XVRf
