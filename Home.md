@@ -28,3 +28,16 @@ Harbor
 This map does not have any special features. If you wish to make a more traditional map, you may use this one as reference (however, it does contain basic filters that are necessary when making your XML).
 
 **XML** - https://pastebin.com/4fV8XVRf
+
+Insanihe
+-
+
+**Overview** `Insanihe` is a 2 team small DTM with rounded lanes and over-the-void gameplay, with diamond-shape monuments. Insanihe was built by Obelistics, and contains 2 coal monuments that must be destroyed.
+
+![](http://i.imgur.com/RmQ1mod.png?1)
+
+**Features** 
+- This map features void regions enabling you to build through the map, available in the XML, and regions that are under <negative> will allow you to build in regions under it if void building is disabled. 
+- It also features kill streak rewards, where you get special items for getting 1 kill (golden apple, 6 arrows, and 4 logs), and for 5 kills you get 4 webs.
+
+**XML** - https://pastebin.com/nBXZrt65
