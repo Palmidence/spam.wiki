@@ -6,6 +6,8 @@ Hemlock
 **Overview**
 `Hemlock` is a 2 team DTM with sloping mountains, featuring portals and standard obsidian monuments. Hemlock was built by mitchii_, ViceWatercolour, & Obelistics, and contains 3 obsidian blocks that must be destroyed.
 
+![](http://i.imgur.com/KJZzdP1.jpg?1)
+
 **Features**
 - This map features lanes in the center that require bridging. The void regions that make this possible are available in the XML, and regions that are under <negative> will allow you to build in regions under it if void building is disabled.
 - It also features kill rewards, where you get a golden apple and 12 arrows for each kill. 
