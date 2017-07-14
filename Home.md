@@ -20,7 +20,7 @@ Harbor
 -
 
 **Overview**
-`Harbor` is a 2 team DTC with a dock-and-harbor style platform, featuring a more traditional style DTC. Harbor was built by DoomyBoy, and contains a standard obsidian core that must be leaked down below.
+`Harbor` is a 2 team DTC with a dock-and-harbor style platform, featuring a more traditional style of gameplay. Harbor was built by DoomyBoy, and contains a standard obsidian core that must be leaked down below.
 
 ![](http://i.imgur.com/kHF2T4S.png?1)
 
